@@ -98,3 +98,10 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;
   .seal{animation:none}#stage-main{animation:none}
   .card,.flap,.stage{transition-duration:.01s;transition-delay:0s}
 }
+/* زر الخريطة */
+.map-wrap{margin-top:1.6rem}
+.map-btn{display:inline-block;font-family:"Tajawal",sans-serif;font-size:1rem;font-weight:500;color:var(--ink);
+  background:rgba(255,255,255,.6);border:1px solid var(--gold);padding:.7rem 2rem;text-decoration:none;transition:background .3s,color .3s}
+.map-btn:hover{background:var(--gold);color:#fff}
+.map-btn:focus-visible{outline:2px solid var(--gold-d);outline-offset:4px}
+.map-btn[hidden]{display:none}
