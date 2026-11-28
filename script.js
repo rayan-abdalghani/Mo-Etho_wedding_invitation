@@ -14,6 +14,7 @@
   $("guest-name").setAttribute("aria-label", WEDDING.nameStep.placeholder);
   $("name-next").textContent = WEDDING.nameStep.next;
   $("name-skip").textContent = WEDDING.nameStep.skip;
+  if (WEDDING.mapUrl) { const a = $("map-link"); a.href = WEDDING.mapUrl; a.textContent = WEDDING.mapLabel; a.hidden = false; }
   $("count-done").textContent = WEDDING.countdownDone;
   ["d", "h", "m", "s"].forEach((k) => ($("l-" + k).textContent = WEDDING.labels[k]));
 
