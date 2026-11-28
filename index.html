@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>دعوة زفاف محمد وإيثار</title>
+<meta property="og:title" content="دعوة زفاف محمد وإيثار">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Aref+Ruqaa:wght@400;700&family=Tajawal:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage-envelope" class="stage">
+  <div class="env" id="env">
+    <div class="env-back"></div>
+    <div class="card"><span class="card-names" id="card-names"></span></div>
+    <div class="env-front"></div>
+    <div class="flap"><div class="flap-out"></div><div class="flap-in"></div></div>
+    <button class="seal" id="seal" type="button" aria-label="افتح الدعوة">
+      <svg viewBox="0 0 100 100" aria-hidden="true">
+        <defs>
+          <radialGradient id="g" cx="35%" cy="30%" r="80%">
+            <stop offset="0" stop-color="#E6CF9D"/><stop offset=".6" stop-color="#C9A96E"/><stop offset="1" stop-color="#A8864B"/>
+          </radialGradient>
+        </defs>
+        <path d="M50 3c9 0 13 6 21 7s17 7 18 17 6 14 6 23-6 13-6 23-9 15-18 17-12 7-21 7-13-6-21-7-17-7-18-17-6-14-6-23 6-13 6-23S20 12 29 10 41 3 50 3z" fill="url(#g)"/>
+        <circle cx="50" cy="50" r="33" fill="none" stroke="#A8864B" stroke-width="1.2"/>
+        <circle cx="50" cy="50" r="30" fill="none" stroke="#F3E4BE" stroke-width=".6" opacity=".7"/>
+        <g font-family="Georgia, 'Times New Roman', serif" fill="#7A5E2E" text-anchor="middle">
+          <text x="38" y="58" font-size="30" font-style="italic" font-weight="700">M</text>
+          <text x="50" y="50" font-size="13" font-style="italic" opacity=".85">&amp;</text>
+          <text x="63" y="62" font-size="30" font-style="italic" font-weight="700">E</text>
+        </g>
+      </svg>
+    </button>
+  </div>
+  <p class="env-msg" id="env-msg"></p>
+  <button class="open-btn" id="open-btn" type="button"></button>
+</main>
+
+<section id="stage-name" class="stage" hidden>
+  <svg class="orn" aria-hidden="true"><use href="#sprig"/></svg>
+  <h1 class="name-title" id="name-title"></h1>
+  <input id="guest-name" class="name-input" type="text" maxlength="40" autocomplete="off" enterkeyhint="done">
+  <div class="name-actions">
+    <button class="open-btn" id="name-next" type="button"></button>
+    <button class="link-btn" id="name-skip" type="button"></button>
+  </div>
+</section>
+
+<div id="stage-main" hidden>
+  <p class="greeting" id="greeting" hidden><span id="greet-hello"></span> <strong id="greet-name"></strong><br><span id="greet-line"></span></p>
+
+  <section class="block verse">
+    <p class="bismillah">بسم الله الرحمن الرحيم</p>
+    <svg class="div" aria-hidden="true"><use href="#divider"/></svg>
+    <p class="ayah">﴿وَخَلَقْنَاكُمْ أَزْوَاجًا﴾</p>
+  </section>
+
+  <section class="block">
+    <article class="frame">
+      <div class="frame-in">
+        <p class="family">آل بخيت أحمد محمد</p>
+        <p class="family-and">و</p>
+        <p class="family">آل عبدالرحيم أحمد محمد</p>
+        <h2 class="couple" id="couple"></h2>
+        <p class="text">بكل الحب والفرح، نتشرف بدعوتكم لتناول وجبة الغداء ومشاركتنا فرحة زواج ابننا البار الدكتور محمد على ابنتنا إيثار.</p>
+        <p class="details">الجمعة 11 ديسمبر 2026م، الساعة الواحدة ظهراً.</p>
+        <p class="details">بمنزلنا العامر بالسلمة، مربع 2.</p>
+      </div>
+    </article>
+  </section>
+
+  <section class="block">
+    <div class="count" id="count" role="timer">
+      <div><b id="c-d">٠٠</b><span id="l-d"></span></div>
+      <div><b id="c-h">٠٠</b><span id="l-h"></span></div>
+      <div><b id="c-m">٠٠</b><span id="l-m"></span></div>
+      <div><b id="c-s">٠٠</b><span id="l-s"></span></div>
+    </div>
+    <p class="count-done" id="count-done" hidden></p>
+  </section>
+
+  <section class="block closing">
+    <p class="text">حضوركم شرف لنا، وفرحتنا لا تكتمل إلا بكم.</p>
+    <p class="text">بارك الله لنا ولكم، وجمع بيننا في خير.</p>
+    <svg class="orn" aria-hidden="true"><use href="#sprig"/></svg>
+  </section>
+</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <g id="half" fill="none" stroke="#C9A96E" stroke-width="1.2" stroke-linecap="round">
+    <path d="M60 40C75 40 95 38 112 22"/>
+    <path d="M70 39c1-9 6-13 13-13-1 8-6 12-13 13z"/>
+    <path d="M88 35c3-8 9-11 16-10-2 7-8 11-16 10z"/>
+    <path d="M102 28c4-6 9-7 14-4-3 5-8 7-14 4z"/>
+  </g>
+  <symbol id="sprig" viewBox="0 0 120 50"><use href="#half"/><use href="#half" transform="translate(120 0) scale(-1 1)"/></symbol>
+  <symbol id="divider" viewBox="0 0 200 20"><path d="M0 10h82M118 10h82" stroke="#C9A96E" fill="none"/><path d="M100 3l7 7-7 7-7-7z" fill="none" stroke="#C9A96E"/><circle cx="100" cy="10" r="1.6" fill="#C9A96E"/></symbol>
+</defs></svg>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
